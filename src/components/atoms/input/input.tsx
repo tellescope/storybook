@@ -37,6 +37,7 @@ export const Input = (props: InputProps) => {
             setInternalValue(e.target.value);
         }
     };
+
     const currentValue = isControlled ? props.value! : internalValue;
 
     if (props.appearance === 'distinct') {
@@ -56,7 +57,7 @@ export const Input = (props: InputProps) => {
         const hasStartAdornment = !!startIcon;
         const pos = getPos("outlined");
         return (
-            <FormControl variant={"outlined"} size={size} error={error} {...FormControlProps}>
+            <FormControl fullWidth variant={"outlined"} size={size} error={error} {...FormControlProps}>
                 <MuiTextField
                     variant={"outlined"}
                     value={currentValue}
